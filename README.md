@@ -17,6 +17,7 @@ Hi👋, I'm **Ardi**. As a Software Engineering student in Indonesia, I enjoy bu
 
 ### Featured Projects
 - **[Step into Light](https://github.com/ardipuji/step-into-light)** ([Play on itch.io](https://ardipuji.itch.io/step-into-light)): A 2D pixel art platformer game built with Godot 4. Collect coins, avoid slimes and gaps, and complete every level.
+
 ---
 
 ### GitHub Stats
@@ -25,12 +26,21 @@ Hi👋, I'm **Ardi**. As a Software Engineering student in Indonesia, I enjoy bu
   <img src="https://github-stats-extended.vercel.app/api/top-langs?username=ardipuji&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
 </p>
 
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ardipuji/ardipuji/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ardipuji/ardipuji/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/ardipuji/ardipuji/output/github-contribution-grid-snake.svg">
+</picture>
+
 ---
 
 ### Connect with Me
 - **Email:** [hardipuji19@gmail.com](mailto:hardipuji19@gmail.com)
 
 ---
+
 <p align="center">
   <i>"Anyone who has never made a mistake has never tried anything new." - Albert Einstein</i>
 </p>
