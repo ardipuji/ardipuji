@@ -22,12 +22,13 @@ Hi👋, I'm **Ardi**. As a Software Engineering student in Indonesia, I enjoy bu
 
 ### GitHub Stats
 <p align="left">
-  <img src="https://github-stats-extended.vercel.app/api?username=ardipuji&show_icons=true&theme=tokyonight&hide_border=true" alt="Ardi's GitHub Stats" height="165" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=ardipuji&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api?username=ardipuji&show_icons=true&bg_color=0D1117&title_color=7AA2F7&text_color=C0CAF5&icon_color=7DCFFF&border_color=7AA2F7&hide_border=true" alt="Ardi's GitHub Stats" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=ardipuji&layout=compact&bg_color=0D1117&title_color=7AA2F7&text_color=C0CAF5&icon_color=7DCFFF&border_color=7AA2F7&hide_border=true" alt="Top Languages" height="165" />
 </p>
 
-<br>
+---
 
+### Contribution Snake
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ardipuji/ardipuji/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ardipuji/ardipuji/output/github-contribution-grid-snake.svg">
