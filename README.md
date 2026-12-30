@@ -61,7 +61,7 @@ Hi👋, I'm **Ardi**. As a Software Engineering student in Indonesia, I enjoy bu
 ---
 
 ### Connect with Me
-- **Email:** [hardipuji19@gmail.com](mailto:hardipuji19@gmail.com)
+- **Email:** [ardipuji.dev@gmail.com](mailto:ardipuji.dev@gmail.com)
 
 ---
 
