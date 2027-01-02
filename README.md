@@ -45,8 +45,8 @@ Hi👋, I'm **Ardi**. As a Software Engineering student in Indonesia, I enjoy bu
 
 ### GitHub Stats
 <p align="left">
-  <img src="https://github-stats-extended.vercel.app/api?username=ardipuji&show_icons=true&bg_color=0D1117&title_color=2596FF&text_color=F0F0F0&icon_color=58B4FF&border_color=0D5BB5&hide_border=true&cache_seconds=1800&v=2" alt="Ardi's GitHub Stats" height="165" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=ardipuji&layout=compact&bg_color=0D1117&title_color=2596FF&text_color=F0F0F0&icon_color=58B4FF&border_color=0D5BB5&hide_border=true&cache_seconds=1800&v=2" alt="Top Languages" height="165" />
+  <img src="https://ardipuji-stats.vercel.app/api?username=ardipuji&show_icons=true&count_private=true&bg_color=0D1117&title_color=2596FF&text_color=F0F0F0&icon_color=58B4FF&border_color=0D5BB5&hide_border=true" alt="Ardi's GitHub Stats" height="165" />
+  <img src="https://ardipuji-stats.vercel.app/api/top-langs?username=ardipuji&layout=compact&bg_color=0D1117&title_color=2596FF&text_color=F0F0F0&icon_color=58B4FF&border_color=0D5BB5&hide_border=true" alt="Top Languages" height="165" />
 </p>
 
 ---
