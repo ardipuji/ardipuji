@@ -40,6 +40,7 @@ Hi👋, I'm **Ardi**. As a Software Engineering student in Indonesia, I enjoy bu
 
 ### Featured Projects
 - **[Step into Light](https://github.com/ardipuji/step-into-light)** ([Play on itch.io](https://ardipuji.itch.io/step-into-light)): A 2D pixel art platformer game built with Godot 4. Collect coins, avoid slimes and gaps, and complete every level.
+- **[Catur CLI](https://github.com/ardipuji/catur-cli)** ([See on PyPi](https://pypi.org/project/catur-cli)): Play chess in your terminal against style-driven Elo bots, a personal coach, or a friend online—with built-in game review and no external chess engine required.
 
 ---
 
